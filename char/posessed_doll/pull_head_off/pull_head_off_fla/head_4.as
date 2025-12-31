@@ -1,0 +1,14 @@
+package pull_head_off_fla
+{
+   import flash.display.MovieClip;
+   
+   public dynamic class head_4 extends MovieClip
+   {
+      
+      public function head_4()
+      {
+         super();
+      }
+   }
+}
+
